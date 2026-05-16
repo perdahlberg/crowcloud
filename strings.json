@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Anslut till CrowCloud",
+        "description": "Ange dina CrowCloud-inloggningsuppgifter och panel-ID.",
+        "data": {
+          "username": "E-post (CrowCloud-konto)",
+          "password": "Lösenord",
+          "panel_id": "Panel-ID (t.ex. 0013a129f971)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Felaktiga inloggningsuppgifter eller panel-ID."
+    },
+    "abort": {
+      "already_configured": "Panel redan konfigurerad."
+    }
+  }
+}

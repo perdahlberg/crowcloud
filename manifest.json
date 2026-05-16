@@ -1,0 +1,11 @@
+{
+  "domain": "crowcloud",
+  "name": "CrowCloud Alarm",
+  "version": "1.0.0",
+  "documentation": "https://github.com/yourusername/ha-crowcloud",
+  "requirements": [],
+  "dependencies": [],
+  "codeowners": [],
+  "iot_class": "cloud_polling",
+  "config_flow": true
+}
